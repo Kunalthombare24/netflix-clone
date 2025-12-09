@@ -1,0 +1,101 @@
+.navebar{
+    width: 100%;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    font-size: 14px;
+    color: #e5e5e5;
+    background-image: linear-gradient(180deg, rgba(0,0,0,0.7) 10%, transparent);
+    z-index: 1;
+}
+
+.navebar-left{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.navebar-left img{
+    width: 90px;
+}
+
+.navebar-left ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.navebar-left ul li{
+    cursor: pointer;
+}
+
+.navebar-right{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navebar-right .icons{
+    width: 19px;
+    cursor: pointer;
+}
+
+.navebar-right .profile{
+    border-radius: 4px;
+    width: 27px;
+}
+
+.navebar-profile{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+.navebar .dropdown{
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: max-content;
+    background: #191919;
+    padding: 18px 22px;
+    border-radius: 2px;
+    text-decoration: underline;
+    z-index: 1;
+    display: none;
+}
+
+.navebar .dropdown p{
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.navebar-profile:hover .dropdown{
+    display: block;
+}
+
+.dark-nave{
+    background: #141414;
+}
+
+@media (max-width: 800px) {
+    .navebar{
+        padding: 20px 4%;
+    }
+    .navebar-left ul{
+        display: none;
+    }
+    .navebar img{
+        height: 24px;
+    }
+}
+
+@media (max-width: 500px) {
+    .navebar img{
+        height: 20px;
+    }
+    .navebar-right{
+        gap: 10px;
+    }
+}
